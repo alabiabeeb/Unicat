@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unicat - Modern E-Learning Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Unicat<span>.</span></h1>
+                        <p>E-Learning</p>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#courses" class="nav-link">Courses</a></li>
+                        <li><a href="#instructors" class="nav-link">Instructors</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="header-actions">
+                    <div class="search-toggle" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <button class="btn btn-login">Sign In</button>
+                    <button class="btn btn-primary btn-signup">Get Started</button>
+                    <div class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-bar" id="searchBar">
+                <div class="search-container">
+                    <input type="text" placeholder="Search courses, instructors, topics..." id="searchInput">
+                    <button class="btn btn-primary search-btn">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                    <button class="close-search" id="closeSearch">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="search-suggestions">
+                    <h4>Popular Searches</h4>
+                    <div class="tags">
+                        <span class="tag">Web Development</span>
+                        <span class="tag">Data Science</span>
+                        <span class="tag">UI/UX Design</span>
+                        <span class="tag">Digital Marketing</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Business Analytics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <ul class="mobile-nav">
+                    <li><a href="#home" class="mobile-link active">Home</a></li>
+                    <li><a href="#about" class="mobile-link">About</a></li>
+                    <li><a href="#courses" class="mobile-link">Courses</a></li>
+                    <li><a href="#instructors" class="mobile-link">Instructors</a></li>
+                    <li><a href="#contact" class="mobile-link">Contact</a></li>
+                    <li class="mobile-auth">
+                        <button class="btn btn-login">Sign In</button>
+                        <button class="btn btn-primary btn-signup">Get Started</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Learn <span class="highlight">Without</span> Limits</h1>
+                    <p class="hero-subtitle">Start, switch, or advance your career with 5,000+ courses from top instructors and companies</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3>5,000+</h3>
+                            <p>Online Courses</p>
+                        </div>
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Expert Instructors</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50K+</h3>
+                            <p>Active Students</p>
+                        </div>
+                    </div>
+                    <div class="hero-search">
+                        <input type="text" placeholder="What do you want to learn?">
+                        <select class="category-select">
+                            <option value="">All Categories</option>
+                            <option value="tech">Technology</option>
+                            <option value="business">Business</option>
+                            <option value="design">Design</option>
+                            <option value="marketing">Marketing</option>
+                        </select>
+                        <button class="btn btn-primary btn-lg">
+                            <i class="fas fa-search"></i> Find Courses
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/news_1.jpg" alt="Online Learning">
+                    <div class="floating-card">
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div>
+                                <h4>Certified Courses</h4>
+                                <p>Industry-recognized certifications</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Unicat?</h2>
+                <p class="section-subtitle">Learn new skills with our comprehensive learning platform</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with real-world experience and proven teaching abilities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Interactive Learning</h3>
+                    <p>Engage with hands-on projects, quizzes, and interactive coding exercises.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certifications</h3>
+                    <p>Earn recognized certificates to showcase your skills to employers and peers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Lifetime Access</h3>
+                    <p>Get lifetime access to course materials, including future updates and improvements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Courses -->
+    <section class="courses" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Courses</h2>
+                <p class="section-subtitle">Most enrolled courses by our students</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="images/course_3.jpg" alt="Web Development">
+                        <span class="course-category">Development</span>
+                        <div class="course-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span>(1,234)</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Complete Web Development Bootcamp 2024</h3>
+                        <p>Learn HTML, CSS, JavaScript, React, Node.js, MongoDB and more!</p>
+                        <div class="course-meta">
+                            <div class="instructor">
+                                <i class="fas fa-user"></i>
+                                <span>John Doe</span>
+                            </div>
+                            <div class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span>45 hours</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">
+                                <span class="current">$89.99</span>
+                                <span class="original">$199.99</span>
+                            </div>
+                            <button class="btn btn-outline">
+                                <i class="fas fa-shopping-cart"></i> Enroll
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="images/course_2.jpg" alt="Data Science">
+                        <span class="course-category">Data Science</span>
+                        <div class="course-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span>(987)</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Data Science & Machine Learning</h3>
+                        <p>Master Python, Pandas, NumPy, Matplotlib, Scikit-learn, TensorFlow, and more.</p>
+                        <div class="course-meta">
+                            <div class="instructor">
+                                <i class="fas fa-user"></i>
+                                <span>Sarah Johnson</span>
+                            </div>
+                            <div class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span>60 hours</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">
+                                <span class="current">$99.99</span>
+                                <span class="original">$249.99</span>
+                            </div>
+                            <button class="btn btn-outline">
+                                <i class="fas fa-shopping-cart"></i> Enroll
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="images/course_1.jpg" alt="UI/UX Design">
+                        <span class="course-category">Design</span>
+                        <div class="course-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span>(856)</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>UI/UX Design Masterclass</h3>
+                        <p>Learn User Interface, User Experience design, Figma, Adobe XD, and prototyping.</p>
+                        <div class="course-meta">
+                            <div class="instructor">
+                                <i class="fas fa-user"></i>
+                                <span>Michael Chen</span>
+                            </div>
+                            <div class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span>35 hours</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">
+                                <span class="current">$79.99</span>
+                                <span class="original">$179.99</span>
+                            </div>
+                            <button class="btn btn-outline">
+                                <i class="fas fa-shopping-cart"></i> Enroll
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-primary btn-lg">
+                    <i class="fas fa-book-open"></i> View All Courses
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start Learning Today</h2>
+                <p>Join thousands of students who have transformed their careers with Unicat</p>
+                <button class="btn btn-primary btn-xl" style="background-color: #2cc5ef;">
+                    <i class="fas fa-rocket"></i> Start Free Trial
+                </button>
+                <p class="cta-note">7-day free trial • No credit card required</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h3>Unicat<span>.</span></h3>
+                            <p>Learn Without Limits</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">Unicat is a leading online learning platform helping individuals and organizations achieve their goals through flexible, effective digital learning.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#">Browse Courses</a></li>
+                        <li><a href="#">Instructor</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for the latest course updates and tips.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Unicat Learning Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
